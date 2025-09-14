@@ -1,0 +1,195 @@
+/* Menu de navegação */
+.menu {
+	background: #1a1b1e;
+	border-bottom: 1px solid #2d2f31;
+	margin-bottom: 0.5rem;
+}
+.menu ul {
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	gap: 2.5rem;
+	margin: 0;
+	padding: 0.7rem 0;
+}
+.menu li {
+	display: inline;
+}
+.menu a {
+	color: #ffb347;
+	text-decoration: none;
+	font-family: 'Montserrat', Arial, sans-serif;
+	font-weight: 600;
+	font-size: 1.05rem;
+	letter-spacing: 0.5px;
+	transition: color 0.2s;
+}
+.menu a:hover {
+	color: #fff;
+	text-shadow: 0 0 6px #ffb34799;
+}
+
+/* Área de mídia dentro dos cards */
+.midia {
+	margin-top: 0.7rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.5rem;
+}
+.midia img, .midia video {
+	max-width: 120px;
+	border-radius: 8px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.13);
+	border: 1px solid #35363a;
+}
+.midia video {
+	background: #232526;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	font-family: 'Montserrat', 'Roboto', Arial, sans-serif;
+	background: linear-gradient(120deg, #232526 0%, #414345 100%);
+	min-height: 100vh;
+	color: #eaeaea;
+}
+
+header {
+	background: #232526;
+	text-align: center;
+	padding: 2.5rem 1rem 1.5rem 1rem;
+	border-bottom: 2px solid #2d2f31;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+header h1 {
+	font-family: 'Montserrat', Arial, sans-serif;
+	color: #ffb347;
+	font-size: 2.4rem;
+	margin: 0 0 0.7rem 0;
+	letter-spacing: 1px;
+	font-weight: 700;
+}
+
+header p {
+	color: #bdbdbd;
+	font-size: 1.1rem;
+	margin: 0;
+	font-weight: 400;
+}
+
+.destaque {
+	background: #292b2f;
+	margin: 2.5rem auto 2rem auto;
+	max-width: 700px;
+	border-radius: 12px;
+	box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+	padding: 1.7rem 2rem;
+}
+
+.destaque h2 {
+	color: #ffb347;
+	font-family: 'Montserrat', Arial, sans-serif;
+	margin-top: 0;
+	font-size: 1.5rem;
+	font-weight: 700;
+	letter-spacing: 1px;
+}
+
+.anime-destaque {
+	display: flex;
+	align-items: center;
+	gap: 1.5rem;
+	margin-top: 1.2rem;
+}
+.anime-destaque img {
+	width: 110px;
+	border-radius: 10px;
+	border: 2px solid #ffb347;
+	background: #232526;
+}
+.anime-destaque h3 {
+	margin: 0 0 0.3rem 0;
+	color: #ffb347;
+	font-size: 1.2rem;
+	font-weight: 700;
+}
+.anime-destaque p {
+	margin: 0;
+	color: #bdbdbd;
+	font-size: 1rem;
+}
+
+.galeria {
+	max-width: 1000px;
+	margin: 0 auto 2.5rem auto;
+	background: #292b2f;
+	border-radius: 12px;
+	box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+	padding: 1.7rem 2rem;
+}
+.galeria h2 {
+	color: #ffb347;
+	font-family: 'Montserrat', Arial, sans-serif;
+	margin-top: 0;
+	font-size: 1.3rem;
+	font-weight: 700;
+	letter-spacing: 1px;
+}
+.cards {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1.2rem;
+	justify-content: center;
+	margin-top: 1.2rem;
+}
+.card {
+	background: #232526;
+	border-radius: 10px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.13);
+	padding: 1rem 0.5rem 0.7rem 0.5rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 140px;
+	transition: transform 0.2s, box-shadow 0.2s;
+	cursor: pointer;
+	border: 1px solid #35363a;
+}
+.card:hover {
+	transform: scale(1.04) translateY(-4px);
+	box-shadow: 0 6px 24px rgba(255, 179, 71, 0.13);
+	border-color: #ffb347;
+}
+.card img {
+	width: 80px;
+	height: 80px;
+	object-fit: contain;
+	border-radius: 8px;
+	margin-bottom: 0.5rem;
+	background: #292b2f;
+	border: 1.5px solid #ffb347;
+}
+.card span {
+	font-family: 'Montserrat', Arial, sans-serif;
+	color: #ffb347;
+	font-size: 1rem;
+	margin-top: 0.2rem;
+	font-weight: 600;
+	letter-spacing: 0.5px;
+}
+
+footer {
+	background: #232526;
+	color: #bdbdbd;
+	text-align: center;
+	padding: 1.2rem 0;
+	font-size: 1rem;
+	letter-spacing: 1px;
+	border-top-left-radius: 12px;
+	border-top-right-radius: 12px;
+	margin-top: 2.5rem;
+	box-shadow: 0 -2px 8px rgba(0,0,0,0.10);
+}
